@@ -32,6 +32,6 @@ Inputs:
 * State On = 1 / Off = 0 (State)
 
 Outputs:
-???
+* State On = 1 / Off = 0 (State)
 
 
