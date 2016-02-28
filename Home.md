@@ -18,6 +18,8 @@ Das SmartFritz-Package besteht aus 3 Nodes:
 * FritzSet
 * FritzGet
 
+! Eigentlich sollte der Anwender nichts von Session IDs etc. wissen. IP sollte reichen...
+
 ## FritzGetInfo
 Inputs (Fritz-Box):
 * IP-Adresse
