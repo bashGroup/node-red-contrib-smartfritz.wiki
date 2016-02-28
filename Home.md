@@ -1,10 +1,4 @@
 Welcome to the node-red-contrib-smartfritz wiki!
-# Node-Konzept
-Das SmartFritz-Package besteht aus 3 Nodes:
-* FritzGetInfo
-* FritzSet
-* FritzGet
-
 # Lib-API
 * Get the session ID (getSessionID)
 * Get the switch (FRITZ!DECT 200) State (getSwitchState)
@@ -17,6 +11,12 @@ Das SmartFritz-Package besteht aus 3 Nodes:
 * Get the phone list (getPhoneList)
 * Set the guest wlan (setGuestWLan)
 * Get the guest wlan settings (getGuestWLan)
+
+# Node-Konzept
+Das SmartFritz-Package besteht aus 3 Nodes:
+* FritzGetInfo
+* FritzSet
+* FritzGet
 
 ## FritzGetInfo
 Inputs (Fritz-Box):
