@@ -13,22 +13,32 @@ Welcome to the node-red-contrib-smartfritz wiki!
 * Get the guest wlan settings (getGuestWLan)
 
 # Node-Konzept
-Das SmartFritz-Package besteht aus 3 Nodes:
-* FritzGetInfo
-* FritzSet
-* FritzGet
+Das SmartFritz-Package besteht aus 2 Nodes:
+* FritzRead
+* FritzWrite
 
 ! Eigentlich sollte der Anwender nichts von Session IDs etc. wissen. IP sollte reichen...
 
-## FritzGetInfo
+## SmartFritzRead
 Inputs (Fritz-Box):
-* IP-Adresse
-* Benutzername (optional)
-* Passwort
+* IP
+* User (optional)
+* Pass
+* AID (optional)
 
 Outputs:
-* SessionID (SID)
-* Actuator identification number (AIN)
+* Switch
+** State
+** Energy
+* GuestWiFiState
+** xxx
+
+## SmartFritzWrite
+Inputs (Fritz-Box):
+* IP
+* User (optional)
+* Pass
+* AID (optional)
 
 ## FritzGetSwitchState
 Inputs:
