@@ -15,7 +15,7 @@ Outputs:
 * SessionID (SID)
 * Actuator identification number (AIN)
 
-## FritzGet
+## FritzGetSwitchState
 Inputs:
 * SessionID (SID)
 * Actuator identification number (AIN)
@@ -25,7 +25,7 @@ Outputs:
 * State On = 1 / Off = 0 (State)
 * ???
 
-## FritzSet
+## FritzSetSwitchState
 Inputs:
 * SessionID (SID)
 * Actuator identification number (AIN)
